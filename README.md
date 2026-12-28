@@ -74,7 +74,7 @@ This comparison demonstrates that more complex models do not necessarily outperf
 
 ## 📈 Model Performance
 
-The selected Ridge Regression model achieved the following results during the initial evaluation:
+The selected Ridge Regression model achieved the following results on the test set:
 
 | Metric | Result |
 |---|---:|
@@ -87,7 +87,7 @@ The testing R² indicates that the model explained approximately **77% of the va
 
 The MAE indicates an average absolute prediction error of approximately **0.45 marks**.
 
-> **Note:** These results are from the initial evaluation. The final deployment pipeline was retrained with integrated preprocessing, so its performance should be verified separately.
+RMSE is much higher than MAE, which suggests a few predictions have large errors.
 
 ## 📉 Model Comparison Visualization
 
@@ -133,7 +133,7 @@ The dashboard displays:
 ## 📁 Project Structure
 
 ```text
-student-marks-prediction/
+Student_Marks_Prediction/
 │
 ├── data/
 │   └── StudentPerformanceFactors.csv
@@ -160,8 +160,8 @@ student-marks-prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Anant-083/student-marks-prediction.git
-cd student-marks-prediction
+git clone https://github.com/Anant-083/Student_Marks_Prediction.git
+cd Student_Marks_Prediction
 ```
 
 ### 2. Install Dependencies
